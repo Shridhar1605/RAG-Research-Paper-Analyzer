@@ -1,0 +1,25 @@
+query: What problem does the paper solve and how? k = 3
+Response: Total chunks: 54
+FAISS index built with 54 chunks
+Based on the provided context, the paper addresses the following:
+
+*   **Problem:** The paper addresses machine translation 
+(specifically the WMT 2014 English-to-German task),
+anaphora resolution, and the ability to follow long-distance
+dependencies in encoding.
+*   **How:** It uses a "transformer model" (including "base" 
+and "big" configurations) and an "attention mechanism" 
+(specifically encoder self-attention). The model employs
+"label smoothing" during training to improve accuracy 
+and BLEU scores. The "big transformer model" established 
+a new state-of-the-art BLEU score of 28.4 for English-to-German
+translation at a fraction of the training cost of competitive models.
+
+query: What novel method or technique does the paper propose? k = 5
+Response:Total chunks: 54
+FAISS index built with 54 chunks
+Based on the provided context, the paper proposes **the Transformer**,
+which achieves better BLEU scores than previous state-of-the-art
+models. It utilizes an **attention mechanism** 
+(specifically **encoder self-attention**) to follow 
+long-distance dependencies.
